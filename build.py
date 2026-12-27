@@ -30,8 +30,9 @@ def normalize(data, name):
     data = re.sub(br'(?m)^[ \t]*(127\.0\.0\.1|0\.0\.0\.0|::1|::)[ \t]+', b'0.0.0.0 ', data)
     # An exception-only AdGuard rule-set has no positive condition and fails
     # to load. Make a positive matcher for use in an earlier allow rule.
-    if name == 'hagezi-allowlist-referral':
-        if any(line.strip() and not line.startswith((b'@@', b'!', b'#', b'['))
+    if name.startswith('hagezi-allowlist-'):
+        if any(line.strip() and not line.startswith((b'!', b'#', b'['))
+               and not re.fullmatch(br'@@\|\|[a-zA-Z0-9*_.-]+\^?', line)
                for line in data.splitlines()):
             raise ValueError('unexpected-allowlist-format')
         data = re.sub(br'(?m)^@@', b'', data)
@@ -40,6 +41,19 @@ def normalize(data, name):
     # 1.14 logs its parsed count only if it ignored at least one line.
     # This unsupported header is excluded from both the source and accepted counts.
     return b'[Adblock Plus]\n' + data, count
+
+
+def verify_suffixes(binary, dest, data):
+    # The CLI exits successfully even when nothing matched. Inspect its output.
+    sample = re.search(br'(?m)^\|\|([a-zA-Z0-9_.-]+)\^\r?$', data)
+    if not sample:
+        raise ValueError('missing-suffix')
+    suffix = sample[1].decode('ascii')
+    for host, expected in [('probe.' + suffix, True), ('probe.' + suffix + '.invalid', False)]:
+        run = subprocess.run([binary, 'rule-set', 'match', '-f', 'binary', dest, host],
+                             capture_output=True, timeout=60)
+        if run.returncode or (b'match rules.' in run.stderr + run.stdout) != expected:
+            raise ValueError('suffix-match-failed')
 
 
 def convert(binary, src, dest):
@@ -94,6 +108,11 @@ def build():
                 data, source = normalize(src.read_bytes(), name)
                 src.write_bytes(data)
                 output = convert('./sing-box', src, dest)
+                if name.startswith('hagezi-allowlist-') or name in (
+                        'hagezi-abused-tlds-adblock', 'hagezi-abused-tlds-aggressive'):
+                    if source != output:
+                        raise ValueError('partial-suffix-conversion')
+                    verify_suffixes('./sing-box', dest, data)
                 validate(source, output, old.get('output', 0), int(rule['max_drop_pct']))
                 return dict(source=source, output=output, last_success=today)
             except (ValueError, subprocess.CalledProcessError, subprocess.TimeoutExpired) as exc:

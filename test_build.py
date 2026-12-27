@@ -19,6 +19,31 @@ class Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             build.normalize(b'<html>' + data, 'hosts')
 
+    def test_allowlists(self):
+        header = b'!' * 256 + b'\n'
+        for name in ('referral', 'referral-native', 'url-shortener', 'tlds'):
+            with self.subTest(name=name):
+                key = 'hagezi-allowlist-' + name
+                value, count = build.normalize(header + b'@@||example.org^\r\n', key)
+                self.assertEqual(count, 1)
+                self.assertTrue(value.endswith(b'\n||example.org^\r\n'))
+                for unexpected in (b'||example.org^', b'@@||example.org^$doc', b'@@'):
+                    with self.assertRaisesRegex(ValueError, 'allowlist-format'):
+                        build.normalize(header + unexpected, key)
+        mixed, _ = build.normalize(header + b'@@||example.org^', 'chn-217heidai')
+        self.assertIn(b'@@||example.org^', mixed)
+
+    def test_suffix_match(self):
+        hit = subprocess.CompletedProcess([], 0, b'', b'match rules.[0]')
+        miss = subprocess.CompletedProcess([], 0, b'', b'')
+        for results in ([hit, miss], [miss], [hit, hit]):
+            with patch.object(build.subprocess, 'run', side_effect=results):
+                if results == [hit, miss]:
+                    build.verify_suffixes('sb', 'test.srs', b'||example.org^')
+                else:
+                    with self.assertRaisesRegex(ValueError, 'suffix-match'):
+                        build.verify_suffixes('sb', 'test.srs', b'||example.org^')
+
     def test_threshold(self):
         build.validate(100, 70, 100, 30)
         build.validate(100, 69, 100, 32)
