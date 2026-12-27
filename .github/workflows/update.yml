@@ -22,7 +22,7 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Check catalog and safeguards
         run: |
@@ -42,7 +42,7 @@ jobs:
             echo "::warning::Unable to check sing-box releases"
           fi
 
-      - uses: actions/cache@v6
+      - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: sing-box-*.tar.gz
           key: sing-box-linux-amd64-${{ hashFiles('update.sh') }}
@@ -83,7 +83,7 @@ jobs:
           git push --force-with-lease="refs/heads/rule-set:$BASE" origin "$snapshot:refs/heads/rule-set"
 
       - name: Create Release
-        uses: softprops/action-gh-release@v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5 # v3.1.1
         with:
           tag_name: v${{ env.DATE }}
           name: Rules ${{ env.DATE }}
