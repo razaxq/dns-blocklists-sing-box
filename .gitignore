@@ -22,3 +22,7 @@ rule-names.txt
 # System
 .DS_Store
 Thumbs.db
+
+__pycache__/
+rule-set/status.json
+.install-*/

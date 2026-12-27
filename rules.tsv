@@ -1,0 +1,79 @@
+name	url	group	group_zh	description	description_zh	max_drop_pct
+hagezi-light	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt	🌟 HaGeZi Multi-Purpose	🌟 HaGeZi 多用途规则	Basic protection, low false positive rate.	基础保护，误报率低。	30
+hagezi-normal	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt	🌟 HaGeZi Multi-Purpose	🌟 HaGeZi 多用途规则	Recommended for most users.	推荐大多数用户使用。	30
+hagezi-pro	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt	🌟 HaGeZi Multi-Purpose	🌟 HaGeZi 多用途规则	Better protection, slightly higher chance of false positives.	更好的保护，误报率稍高。	30
+hagezi-pro-plus	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.plus.txt	🌟 HaGeZi Multi-Purpose	🌟 HaGeZi 多用途规则	Pro + more extensive lists.	Pro 版本 + 更广泛的列表。	30
+hagezi-ultimate	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt	🌟 HaGeZi Multi-Purpose	🌟 HaGeZi 多用途规则	Maximum protection, for advanced users.	最大程度的保护，适合高级用户。	30
+1hosts-lite	https://cdn.jsdelivr.net/gh/badmojr/1Hosts@master/Lite/adblock.txt	📦 Conventional & Ads	📦 常规与广告	1Hosts Lite: Lightweight, low false positives.	1Hosts Lite: 轻量级，误报少。	30
+1hosts-xtra	https://cdn.jsdelivr.net/gh/badmojr/1Hosts@master/Xtra/adblock.txt	📦 Conventional & Ads	📦 常规与广告	1Hosts Xtra: Aggressive protection.	1Hosts Xtra: 强力保护。	30
+adaway	https://adaway.org/hosts.txt	📦 Conventional & Ads	📦 常规与广告	AdAway: Mobile-focused hosts file.	AdAway: 移动端 hosts 文件。	30
+adguard-dns-filter	https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt	📦 Conventional & Ads	📦 常规与广告	AdGuard DNS Filter: Standard protection.	AdGuard DNS Filter: 标准 AdGuard 保护。	30
+aw-avenue-ads	https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt	📦 Conventional & Ads	📦 常规与广告	AW Avenue Ads Rule.	AW Avenue 广告规则。	30
+dan-pollock	https://someonewhocares.org/hosts/zero/hosts	📦 Conventional & Ads	📦 常规与广告	Dan Pollock’s List.	Dan Pollock 的列表。	30
+disconnect-ads	https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt	📦 Conventional & Ads	📦 常规与广告	Disconnect: Curated ad domains.	Disconnect: 精选广告域名。	30
+frogeye-firstparty	https://hostfiles.frogeye.fr/firstparty-trackers-hosts.txt	📦 Conventional & Ads	📦 常规与广告	Frogeye: First-party trackers.	Frogeye: 第一方追踪器。	30
+goodbye-ads	https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Hosts/GoodbyeAds.txt	📦 Conventional & Ads	📦 常规与广告	Goodbye Ads: Mobile / YouTube focus.	Goodbye Ads: 移动端/YouTube 重点。	30
+oisd-big	https://big.oisd.nl/	📦 Conventional & Ads	📦 常规与广告	OISD Big: Comprehensive blocklist.	OISD Big: 综合拦截列表。	30
+oisd-small	https://small.oisd.nl/	📦 Conventional & Ads	📦 常规与广告	OISD Small: Basic ad blocking.	OISD Small: 基础广告拦截。	30
+peter-lowe	https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext	📦 Conventional & Ads	📦 常规与广告	Peter Lowe’s Blocklist.	Peter Lowe 的拦截列表。	30
+shadowwhisperer-tracking	https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Tracking	📦 Conventional & Ads	📦 常规与广告	ShadowWhisperer Tracking List.	ShadowWhisperer 跟踪列表。	30
+steven-black	https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts	📦 Conventional & Ads	📦 常规与广告	Steven Black’s List.	Steven Black 的列表。	30
+big-list-hacked-malware	https://raw.githubusercontent.com/mitchellkrogza/The-Big-List-of-Hacked-Malware-Web-Sites/master/hosts	🛡️ Security & Privacy	🛡️ 安全与隐私	The Big List of Hacked Malware Web Sites.	被黑恶意软件网站大列表。	30
+dandelion-sprout-anti-malware	https://raw.githubusercontent.com/DandelionSprout/adfilt/master/Alternate%20versions%20Anti-Malware%20List/AntiMalwareAdGuardHome.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	Dandelion Sprout’s Anti-Malware.	Dandelion Sprout 的反恶意软件列表。	30
+hagezi-abused-tlds	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/spam-tlds.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: Most Abused TLDs.	HaGeZi: 滥用最严重的顶级域名。	30
+hagezi-badware-hoster	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/hoster.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: Badware Hoster.	HaGeZi: 恶意软件托管商。	30
+hagezi-bypass	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh-vpn-proxy-bypass.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: DoH/VPN/Proxy Bypass.	HaGeZi: DoH/VPN/代理绕过。	30
+hagezi-doh	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/doh.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: DNS-over-HTTPS servers.	HaGeZi: DNS-over-HTTPS 服务器。	30
+hagezi-dyndns	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/dyndns.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: DynDNS.	HaGeZi: 动态 DNS (DynDNS)。	30
+hagezi-fake	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/fake.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: Fake stores & scam sites.	HaGeZi: 假冒商店与诈骗站点。	30
+hagezi-tif	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/tif.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: Threat Intelligence Feeds.	HaGeZi: 威胁情报源 (TIF)。	30
+hagezi-url-shortener	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/urlshortener.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	HaGeZi: URL Shortener.	HaGeZi: 短链接拦截。	30
+mullvad-privacy	https://raw.githubusercontent.com/mullvad/dns-blocklists/main/output/relay/relay_privacy.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	Mullvad: Privacy / tracker domains.	Mullvad: 隐私/跟踪器域名。	30
+nocoin	https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	NoCoin Filter List.	NoCoin 挖矿拦截列表。	30
+phishing-army	https://phishing.army/download/phishing_army_blocklist_extended.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	Phishing Army.	Phishing Army 钓鱼拦截。	30
+scam-blocklist	https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	Scam Blocklist.	诈骗网站拦截列表。	30
+security-phishing	https://malware-filter.gitlab.io/malware-filter/phishing-filter-agh.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	Phishing URL Blocklist.	钓鱼 URL 拦截列表。	30
+shadowwhisperer-malware	https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Malware	🛡️ Security & Privacy	🛡️ 安全与隐私	ShadowWhisperer Malware List.	ShadowWhisperer 恶意软件列表。	30
+stalkerware	https://raw.githubusercontent.com/AssoEchap/stalkerware-indicators/master/generated/hosts	🛡️ Security & Privacy	🛡️ 安全与隐私	Stalkerware Indicators.	跟踪软件指标。	30
+ublock-badware	https://adguardteam.github.io/HostlistsRegistry/assets/filter_50.txt	🛡️ Security & Privacy	🛡️ 安全与隐私	uBlock Origin: Badware risks.	uBlock Origin: 恶意软件风险。	30
+chn-adrules	https://raw.githubusercontent.com/Cats-Team/AdRules/main/dns.txt	🌍 Regional Lists	🌍 区域列表	🇨🇳 CHN: AdRules DNS List.	🇨🇳 CHN: AdRules DNS 列表。	30
+chn-anti-ad	https://anti-ad.net/adguard.txt	🌍 Regional Lists	🌍 区域列表	🇨🇳 CHN: anti-AD.	🇨🇳 CHN: anti-AD。	30
+hun-hufilter	https://cdn.jsdelivr.net/gh/hufilter/hufilter@gh-pages/hufilter-dns.txt	🌍 Regional Lists	🌍 区域列表	🇭🇺 HUN: Hufilter.	🇭🇺 HUN: Hufilter。	30
+idn-abpindo	https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/aghome.txt	🌍 Regional Lists	🌍 区域列表	🇮🇩 IDN: ABPindo.	🇮🇩 IDN: ABPindo。	30
+irn-persianblocker	https://raw.githubusercontent.com/MasterKia/PersianBlocker/main/PersianBlockerHosts.txt	🌍 Regional Lists	🌍 区域列表	🇮🇷 IRN: PersianBlocker.	🇮🇷 IRN: PersianBlocker。	30
+isr-easylist-hebrew	https://raw.githubusercontent.com/easylist/EasyListHebrew/master/hosts.txt	🌍 Regional Lists	🌍 区域列表	🇮🇱 ISR: EasyList Hebrew.	🇮🇱 ISR: EasyList Hebrew。	30
+kor-list-kr	https://cdn.jsdelivr.net/gh/adguardteam/HostlistsRegistry@main/assets/filter_25.txt	🌍 Regional Lists	🌍 区域列表	🇰🇷 KOR: List-KR DNS (AdGuard HLR).	🇰🇷 KOR: List-KR DNS (AdGuard HLR)。	30
+kor-youlist	https://raw.githubusercontent.com/yous/YousList/master/hosts.txt	🌍 Regional Lists	🌍 区域列表	🇰🇷 KOR: YouList.	🇰🇷 KOR: YouList。	30
+mkd-macedonian	https://raw.githubusercontent.com/cchevy/macedonian-pi-hole-blocklist/master/hosts.txt	🌍 Regional Lists	🌍 区域列表	🇲🇰 MKD: Macedonian Blocklist.	🇲🇰 MKD: 马其顿拦截列表。	30
+nor-dandelion-sprout	https://raw.githubusercontent.com/DandelionSprout/adfilt/master/NorwegianExperimentalList%20alternate%20versions/NordicFiltersAdGuardHome.txt	🌍 Regional Lists	🌍 区域列表	🇳🇴 NOR: Dandelion Sprouts.	🇳🇴 NOR: Dandelion Sprouts。	30
+pol-cert-polska	https://adguardteam.github.io/HostlistsRegistry/assets/filter_41.txt	🌍 Regional Lists	🌍 区域列表	🇵🇱 POL: CERT Polska malicious domains.	🇵🇱 POL: CERT Polska 恶意域名。	30
+pol-filters	https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt	🌍 Regional Lists	🌍 区域列表	🇵🇱 POL: Polish filters.	🇵🇱 POL: 波兰过滤器。	30
+swe-frellwits	https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt	🌍 Regional Lists	🌍 区域列表	🇸🇪 SWE: Frellwit's Swedish Hosts.	🇸🇪 SWE: Frellwit 瑞典语 Hosts。	30
+tur-turkish-ad-hosts	https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt	🌍 Regional Lists	🌍 区域列表	🇹🇷 TUR: Turkish Ad Hosts.	🇹🇷 TUR: 土耳其广告 Hosts。	30
+vnm-abpvn	https://abpvn.com/android/abpvn.txt	🌍 Regional Lists	🌍 区域列表	🇻🇳 VNM: ABPVN List.	🇻🇳 VNM: ABPVN 列表。	30
+dandelion-sprout-push	https://raw.githubusercontent.com/DandelionSprout/adfilt/master/AdGuard%20Home%20Compilation%20List/AdGuardHomeCompilationList-Notifications.txt	🔧 Specific & Other	🔧 特定与其他	Anti Push Notifications.	拦截推送通知。	30
+hagezi-allowlist-referral	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/whitelist-referral.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Referral allowlist. Use only in an allow rule.	HaGeZi: 跳转域名白名单，仅用于放行。	30
+hagezi-anti-piracy	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/anti.piracy.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Anti-Piracy.	HaGeZi: 反盗版。	30
+hagezi-gambling	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/gambling.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Gambling.	HaGeZi: 赌博网站。	30
+hagezi-nsfw	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nsfw.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Adult content.	HaGeZi: 成人内容。	30
+hagezi-popup-ads	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/popupads.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Pop-Up Ads.	HaGeZi: 弹窗广告。	30
+hagezi-safesearch	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/nosafesearch.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Safe search enforcement.	HaGeZi: 强制安全搜索。	30
+hagezi-social	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/social.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Social media domains.	HaGeZi: 社交媒体域名。	30
+hagezi-tracker-amazon	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.amazon.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Amazon Tracker.	HaGeZi: 亚马逊追踪器。	30
+hagezi-tracker-apple	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.apple.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Apple Tracker.	HaGeZi: Apple 跟踪器。	30
+hagezi-tracker-huawei	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.huawei.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Huawei Tracker.	HaGeZi: 华为追踪器。	30
+hagezi-tracker-lg-webos	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.lgwebos.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: LG webOS Tracker.	HaGeZi: LG webOS 追踪器。	30
+hagezi-tracker-oppo-realme	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.oppo-realme.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: OPPO/Realme Tracker.	HaGeZi: OPPO/Realme 跟踪器。	30
+hagezi-tracker-roku	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.roku.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Roku Tracker.	HaGeZi: Roku 追踪器。	30
+hagezi-tracker-samsung	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Samsung Tracker.	HaGeZi: Samsung 跟踪器。	30
+hagezi-tracker-tiktok	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.tiktok.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: TikTok Tracker.	HaGeZi: TikTok 追踪器。	30
+hagezi-tracker-vivo	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.vivo.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Vivo Tracker.	HaGeZi: Vivo 跟踪器。	30
+hagezi-tracker-windows	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.winoffice.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Windows/Office Tracker.	HaGeZi: Windows/Office 跟踪器。	30
+hagezi-tracker-xiaomi	https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.xiaomi.txt	🔧 Specific & Other	🔧 特定与其他	HaGeZi: Xiaomi Tracker.	HaGeZi: Xiaomi 跟踪器。	30
+mullvad-social	https://raw.githubusercontent.com/mullvad/dns-blocklists/main/output/relay/relay_social.txt	🔧 Specific & Other	🔧 特定与其他	Mullvad: Social media domains.	Mullvad: 社交媒体域名。	30
+no-google	https://raw.githubusercontent.com/nickspaargaren/no-google/master/pihole-google-adguard.txt	🔧 Specific & Other	🔧 特定与其他	No Google.	去 Google 列表。	30
+oisd-nsfw-small	https://nsfw-small.oisd.nl/	🔧 Specific & Other	🔧 特定与其他	OISD NSFW Small: Lightweight adult content.	OISD NSFW Small: 轻量成人内容。	30
+oisd-nsfw	https://nsfw.oisd.nl/	🔧 Specific & Other	🔧 特定与其他	OISD NSFW: Adult content.	OISD NSFW: 成人内容。	30
+shadowwhisperer-dating	https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Dating	🔧 Specific & Other	🔧 特定与其他	ShadowWhisperer Dating List.	ShadowWhisperer 约会网站列表。	30
+smart-tv	https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt	🔧 Specific & Other	🔧 特定与其他	Smart TV Blocklist.	智能电视拦截列表。	30
+windows-spy-blocker	https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt	🔧 Specific & Other	🔧 特定与其他	WindowsSpyBlocker: Windows telemetry.	WindowsSpyBlocker: Windows 遥测。	30

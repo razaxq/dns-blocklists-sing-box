@@ -2,8 +2,8 @@ name: Update Rules
 
 on:
   schedule:
-    - cron: '0 2 * * *' # Runs at 02:00 UTC every day
-  workflow_dispatch: # Allows manual trigger
+    - cron: '0 2 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -12,82 +12,75 @@ concurrency:
   group: update-rules
   cancel-in-progress: false
 
-env:
-  SING_BOX_VERSION: "1.11.4"
-
 jobs:
   build:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 40
+    defaults:
+      run:
+        shell: bash
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - name: Checkout Code
-        uses: actions/checkout@v7
+      - uses: actions/checkout@v7
 
-      - name: Get Date
-        run: echo "DATE=$(date -u +%Y.%m.%d)" >> $GITHUB_ENV
-
-      - name: Cache sing-box binary
-        id: cache-sing-box
-        uses: actions/cache@v6
-        with:
-          path: sing-box
-          key: sing-box-${{ env.SING_BOX_VERSION }}-linux-amd64
-
-      - name: Run Update Script
-        env:
-          SING_BOX_VERSION: ${{ env.SING_BOX_VERSION }}
-          PARALLEL_JOBS: "8"
+      - name: Check catalog and safeguards
         run: |
-          chmod +x update.sh
-          ./update.sh
+          python3 docs.py --check
+          python3 -m unittest
+          echo "DATE=$(date -u +%Y.%m.%d)" >> "$GITHUB_ENV"
 
-      - name: Publish to rule-set branch
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check for newer stable sing-box
         run: |
-          # Build a fresh orphan branch containing only the latest .srs files.
-          # Force-pushing it replaces the whole branch each run, so the repo never
-          # accumulates historical blobs for the generated rule-sets.
-          #
-          # Baseline with the existing `rule-set` branch first (if any), then
-          # overlay today's successful outputs. That way, if a single upstream
-          # source fails to download today, its previous .srs is preserved.
-          #
-          # Then retire whatever update.sh no longer produces, so a rule dropped
-          # from update.sh leaves the branch instead of being served frozen
-          # forever. Note this is a breaking change for that rule: its published
-          # address (@rule-set/<name>.srs) starts returning 404, so only remove
-          # a rule from update.sh when you mean to withdraw it.
-          #
-          # `publish/` lives in the workspace (not mktemp) so the Release step
-          # can upload the same merged set that this branch gets.
-          rm -rf publish && mkdir -p publish
-          if git ls-remote --exit-code --heads origin rule-set >/dev/null 2>&1; then
-            git fetch --depth=1 origin rule-set
-            git archive origin/rule-set | tar -x -C publish
-          fi
-          cp -f rule-set/*.srs publish/ 2>/dev/null || true
-
-          # rule-names.txt is written by update.sh and lists every rule it knows
-          # about, including ones that failed today (those keep their baseline
-          # .srs). Anything on the branch that is missing from it is retired.
-          for f in publish/*.srs; do
-            [ -e "$f" ] || continue
-            name="$(basename "$f" .srs)"
-            if ! grep -qxF "$name" rule-names.txt; then
-              echo "Retiring $name.srs (no longer produced by update.sh)"
-              rm -f "$f"
+          pinned=$(sed -n 's/^version=//p' update.sh)
+          if latest=$(gh api repos/SagerNet/sing-box/releases/latest --jq .tag_name); then
+            if [[ "$latest" != "v$pinned" ]]; then
+              echo "::warning::Test $latest before updating pinned sing-box v$pinned"
+              echo "Available sing-box $latest (pinned v$pinned)" >> "$GITHUB_STEP_SUMMARY"
             fi
-          done
+          else
+            echo "::warning::Unable to check sing-box releases"
+          fi
 
-          cd publish
-          git init -q -b rule-set
+      - uses: actions/cache@v6
+        with:
+          path: sing-box-*.tar.gz
+          key: sing-box-linux-amd64-${{ hashFiles('update.sh') }}
+
+      - name: Restore last published rules
+        run: |
+          mkdir rule-set
+          # A missing branch or failed fetch must never become an empty baseline.
+          git fetch --depth=1 origin refs/heads/rule-set
+          echo "BASE=$(git rev-parse FETCH_HEAD)" >> "$GITHUB_ENV"
+          git archive FETCH_HEAD | tar -x -C rule-set
+          if [[ ! -f rule-set/status.json ]]; then
+            gh release view --json body --jq .body | python3 bootstrap.py
+          fi
+
+      - name: Build and validate
+        env:
+          REQUIRE_COMPLETE: '1'
+        run: |
+          bash update.sh
+          cat conversion-stats.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish orphan snapshot
+        run: |
+          # Only include current catalog entries. Never stage obsolete files.
+          export GIT_INDEX_FILE="$RUNNER_TEMP/rules.index"
+          export GIT_WORK_TREE="$PWD/rule-set"
+          export GIT_DIR="$PWD/.git"
+          cd rule-set
+          python3 -c 'import json; print(*(k+".srs" for k in json.load(open("status.json"))), sep="\n")' > "$RUNNER_TEMP/files"
+          git add -f --pathspec-from-file="$RUNNER_TEMP/files"
+          git add -f status.json
           git config user.email "action@github.com"
           git config user.name "GitHub Action"
-          git add *.srs
-          git commit -q -m "Rules ${{ env.DATE }}"
-          git remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          git push --force origin rule-set
+          snapshot=$(git commit-tree "$(git write-tree)" -m "Rules $DATE")
+          mkdir ../publish
+          git archive "$snapshot" | tar -x -C ../publish
+          git push --force-with-lease="refs/heads/rule-set:$BASE" origin "$snapshot:refs/heads/rule-set"
 
       - name: Create Release
         uses: softprops/action-gh-release@v3
@@ -96,14 +89,11 @@ jobs:
           name: Rules ${{ env.DATE }}
           files: publish/*.srs
           body_path: conversion-stats.md
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_unmatched_files: true
 
       - name: Delete Older Releases
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release list --limit 100 --json tagName -q '.[].tagName' | \
-          sort -rV | \
-          tail -n +3 | \
-          xargs -I {} gh release delete "{}" -y --cleanup-tag || true
+          gh release list --limit 100 --json tagName -q '.[].tagName' |
+            grep -Ex 'v[0-9]{4}\.[0-9]{2}\.[0-9]{2}' |
+            sort -rV | tail -n +3 |
+            xargs -r -I {} gh release delete "{}" -y --cleanup-tag
