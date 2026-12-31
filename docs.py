@@ -17,9 +17,7 @@ def render(zh):
         src = rule['url']
         desc = rule['description' + suffix]
         path = f'razaxq/dns-blocklists-sing-box@rule-set/{name}.srs'
-        raw = path.replace('@', '/')
-        lines.append(f'| [`{name}.srs`]({src}) | {desc} | [CDN](https://cdn.jsdelivr.net/gh/{path}) · '
-                     f'[Raw](https://raw.githubusercontent.com/{raw}) |')
+        lines.append(f'| [`{name}.srs`]({src}) | {desc} | [CDN](https://cdn.jsdelivr.net/gh/{path}) |')
     return '\n'.join(lines) + '\n\n'
 
 
