@@ -1,5 +1,7 @@
 # Sing-box DNS Blocklist Rule Sets
 
+[![Monthly jsDelivr CDN requests](https://img.shields.io/jsdelivr/gh/hm/razaxq/dns-blocklists-sing-box?label=jsDelivr&logo=jsdelivr)](https://www.jsdelivr.com/package/gh/razaxq/dns-blocklists-sing-box?tab=stats)
+
 [中文说明](README_zh.md) | English
 
 This repository automatically converts various popular DNS Blocklists (AdGuard Home format) into **Sing-box Rule Set (`.srs`)** format.
