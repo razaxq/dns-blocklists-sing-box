@@ -1,0 +1,492 @@
+{
+  "1hosts-lite": {
+    "last_success": "2027-01-02",
+    "output": 102259,
+    "source": 102259
+  },
+  "1hosts-xtra": {
+    "last_success": "2027-01-02",
+    "output": 786169,
+    "source": 786172
+  },
+  "adaway": {
+    "last_success": "2027-01-02",
+    "output": 6539,
+    "source": 6540
+  },
+  "adguard-dns-filter": {
+    "last_success": "2027-01-02",
+    "output": 213700,
+    "source": 213805
+  },
+  "aw-avenue-ads": {
+    "last_success": "2027-01-02",
+    "output": 1029,
+    "source": 1029
+  },
+  "big-list-hacked-malware": {
+    "last_success": "2027-01-02",
+    "output": 13467,
+    "source": 13822
+  },
+  "chn-10007": {
+    "last_success": "2027-01-02",
+    "output": 14337,
+    "source": 14870
+  },
+  "chn-217heidai": {
+    "last_success": "2027-01-02",
+    "output": 286524,
+    "source": 286578
+  },
+  "chn-adrules": {
+    "last_success": "2027-01-02",
+    "output": 234953,
+    "source": 234953
+  },
+  "chn-anti-ad": {
+    "last_success": "2027-01-02",
+    "output": 108417,
+    "source": 108417
+  },
+  "dan-pollock": {
+    "last_success": "2027-01-02",
+    "output": 13045,
+    "source": 13130
+  },
+  "dandelion-sprout-anti-malware": {
+    "last_success": "2027-01-02",
+    "output": 11858,
+    "source": 12619
+  },
+  "dandelion-sprout-push": {
+    "last_success": "2027-01-02",
+    "output": 482,
+    "source": 490
+  },
+  "disconnect-ads": {
+    "last_success": "2027-01-02",
+    "output": 2699,
+    "source": 2699
+  },
+  "frogeye-firstparty": {
+    "last_success": "2027-01-02",
+    "output": 15114,
+    "source": 15114
+  },
+  "goodbye-ads": {
+    "last_success": "2027-01-02",
+    "output": 277780,
+    "source": 277846
+  },
+  "hagezi-abused-tlds": {
+    "last_success": "2027-01-02",
+    "output": 278,
+    "source": 446
+  },
+  "hagezi-abused-tlds-adblock": {
+    "last_success": "2027-01-02",
+    "output": 127,
+    "source": 127
+  },
+  "hagezi-abused-tlds-aggressive": {
+    "last_success": "2027-01-02",
+    "output": 446,
+    "source": 446
+  },
+  "hagezi-allowlist-referral": {
+    "last_success": "2027-01-02",
+    "output": 993,
+    "source": 993
+  },
+  "hagezi-allowlist-referral-native": {
+    "last_success": "2027-01-02",
+    "output": 1319,
+    "source": 1319
+  },
+  "hagezi-allowlist-tlds": {
+    "last_success": "2027-01-02",
+    "output": 1105,
+    "source": 1105
+  },
+  "hagezi-allowlist-url-shortener": {
+    "last_success": "2027-01-02",
+    "output": 9244,
+    "source": 9244
+  },
+  "hagezi-anti-piracy": {
+    "last_success": "2027-01-02",
+    "output": 66560,
+    "source": 66560
+  },
+  "hagezi-badware-hoster": {
+    "last_success": "2027-01-02",
+    "output": 1374,
+    "source": 1374
+  },
+  "hagezi-bypass": {
+    "last_success": "2027-01-02",
+    "output": 15427,
+    "source": 15427
+  },
+  "hagezi-doh": {
+    "last_success": "2027-01-02",
+    "output": 3561,
+    "source": 3561
+  },
+  "hagezi-doh-top": {
+    "last_success": "2027-01-02",
+    "output": 297,
+    "source": 297
+  },
+  "hagezi-dyndns": {
+    "last_success": "2027-01-02",
+    "output": 1862,
+    "source": 1862
+  },
+  "hagezi-fake": {
+    "last_success": "2027-01-02",
+    "output": 9691,
+    "source": 9691
+  },
+  "hagezi-gambling": {
+    "last_success": "2027-01-02",
+    "output": 765166,
+    "source": 765166
+  },
+  "hagezi-gambling-medium": {
+    "last_success": "2027-01-02",
+    "output": 111524,
+    "source": 111524
+  },
+  "hagezi-gambling-mini": {
+    "last_success": "2027-01-02",
+    "output": 74355,
+    "source": 74355
+  },
+  "hagezi-light": {
+    "last_success": "2027-01-02",
+    "output": 102330,
+    "source": 102330
+  },
+  "hagezi-normal": {
+    "last_success": "2027-01-02",
+    "output": 197207,
+    "source": 197207
+  },
+  "hagezi-nsfw": {
+    "last_success": "2027-01-02",
+    "output": 313801,
+    "source": 313801
+  },
+  "hagezi-popup-ads": {
+    "last_success": "2027-01-02",
+    "output": 74965,
+    "source": 74965
+  },
+  "hagezi-pro": {
+    "last_success": "2027-01-02",
+    "output": 239962,
+    "source": 239962
+  },
+  "hagezi-pro-mini": {
+    "last_success": "2027-01-02",
+    "output": 123720,
+    "source": 123720
+  },
+  "hagezi-pro-plus": {
+    "last_success": "2027-01-02",
+    "output": 281772,
+    "source": 281772
+  },
+  "hagezi-pro-plus-mini": {
+    "last_success": "2027-01-02",
+    "output": 136649,
+    "source": 136649
+  },
+  "hagezi-referral-native": {
+    "last_success": "2027-01-02",
+    "output": 1319,
+    "source": 1319
+  },
+  "hagezi-safesearch": {
+    "last_success": "2027-01-02",
+    "output": 100,
+    "source": 100
+  },
+  "hagezi-social": {
+    "last_success": "2027-01-02",
+    "output": 8309,
+    "source": 8309
+  },
+  "hagezi-tif": {
+    "last_success": "2027-01-02",
+    "output": 997001,
+    "source": 997001
+  },
+  "hagezi-tif-medium": {
+    "last_success": "2027-01-02",
+    "output": 255512,
+    "source": 255512
+  },
+  "hagezi-tif-mini": {
+    "last_success": "2027-01-02",
+    "output": 129748,
+    "source": 129748
+  },
+  "hagezi-tracker-amazon": {
+    "last_success": "2027-01-02",
+    "output": 372,
+    "source": 372
+  },
+  "hagezi-tracker-apple": {
+    "last_success": "2027-01-02",
+    "output": 97,
+    "source": 97
+  },
+  "hagezi-tracker-huawei": {
+    "last_success": "2027-01-02",
+    "output": 147,
+    "source": 147
+  },
+  "hagezi-tracker-lg-webos": {
+    "last_success": "2027-01-02",
+    "output": 463,
+    "source": 463
+  },
+  "hagezi-tracker-oppo-realme": {
+    "last_success": "2027-01-02",
+    "output": 512,
+    "source": 512
+  },
+  "hagezi-tracker-roku": {
+    "last_success": "2027-01-02",
+    "output": 54,
+    "source": 54
+  },
+  "hagezi-tracker-samsung": {
+    "last_success": "2027-01-02",
+    "output": 194,
+    "source": 194
+  },
+  "hagezi-tracker-tiktok": {
+    "last_success": "2027-01-02",
+    "output": 539,
+    "source": 539
+  },
+  "hagezi-tracker-tiktok-extended": {
+    "last_success": "2027-01-02",
+    "output": 958,
+    "source": 958
+  },
+  "hagezi-tracker-vivo": {
+    "last_success": "2027-01-02",
+    "output": 299,
+    "source": 299
+  },
+  "hagezi-tracker-windows": {
+    "last_success": "2027-01-02",
+    "output": 399,
+    "source": 399
+  },
+  "hagezi-tracker-xiaomi": {
+    "last_success": "2027-01-02",
+    "output": 373,
+    "source": 373
+  },
+  "hagezi-ultimate": {
+    "last_success": "2027-01-02",
+    "output": 305999,
+    "source": 305999
+  },
+  "hagezi-ultimate-mini": {
+    "last_success": "2027-01-02",
+    "output": 140197,
+    "source": 140197
+  },
+  "hagezi-url-shortener": {
+    "last_success": "2027-01-02",
+    "output": 9351,
+    "source": 9351
+  },
+  "hun-hufilter": {
+    "last_success": "2027-01-02",
+    "output": 92,
+    "source": 92
+  },
+  "idn-abpindo": {
+    "last_success": "2027-01-02",
+    "output": 135,
+    "source": 135
+  },
+  "irn-persianblocker": {
+    "last_success": "2027-01-02",
+    "output": 259,
+    "source": 263
+  },
+  "isr-easylist-hebrew": {
+    "last_success": "2027-01-02",
+    "output": 182,
+    "source": 183
+  },
+  "kor-list-kr": {
+    "last_success": "2027-01-02",
+    "output": 391,
+    "source": 391
+  },
+  "kor-youlist": {
+    "last_success": "2027-01-02",
+    "output": 626,
+    "source": 627
+  },
+  "mkd-macedonian": {
+    "last_success": "2027-01-02",
+    "output": 210,
+    "source": 210
+  },
+  "mullvad-privacy": {
+    "last_success": "2027-01-02",
+    "output": 50931,
+    "source": 50931
+  },
+  "mullvad-social": {
+    "last_success": "2027-01-02",
+    "output": 354807,
+    "source": 354807
+  },
+  "no-google": {
+    "last_success": "2027-01-02",
+    "output": 3148,
+    "source": 3148
+  },
+  "nocoin": {
+    "last_success": "2027-01-02",
+    "output": 312,
+    "source": 312
+  },
+  "nor-dandelion-sprout": {
+    "last_success": "2027-01-02",
+    "output": 447,
+    "source": 534
+  },
+  "oisd-big": {
+    "last_success": "2027-01-02",
+    "output": 212507,
+    "source": 212507
+  },
+  "oisd-nsfw": {
+    "last_success": "2027-01-02",
+    "output": 516522,
+    "source": 516522
+  },
+  "oisd-nsfw-small": {
+    "last_success": "2027-01-02",
+    "output": 17991,
+    "source": 17991
+  },
+  "oisd-small": {
+    "last_success": "2027-01-02",
+    "output": 70758,
+    "source": 70758
+  },
+  "peter-lowe": {
+    "last_success": "2027-01-02",
+    "output": 3572,
+    "source": 3572
+  },
+  "phishing-army": {
+    "last_success": "2027-01-02",
+    "output": 146516,
+    "source": 146516
+  },
+  "pol-cert-polska": {
+    "last_success": "2027-01-02",
+    "output": 108929,
+    "source": 108929
+  },
+  "pol-filters": {
+    "last_success": "2027-01-02",
+    "output": 1485,
+    "source": 1487
+  },
+  "scam-blocklist": {
+    "last_success": "2027-01-02",
+    "output": 929,
+    "source": 929
+  },
+  "security-phishing": {
+    "last_success": "2027-01-02",
+    "output": 14107,
+    "source": 14133
+  },
+  "shadowwhisperer-dating": {
+    "last_success": "2027-01-02",
+    "output": 1466,
+    "source": 1466
+  },
+  "shadowwhisperer-malware": {
+    "last_success": "2027-01-02",
+    "output": 27239,
+    "source": 27239
+  },
+  "shadowwhisperer-scam": {
+    "last_success": "2027-01-02",
+    "output": 6188,
+    "source": 6188
+  },
+  "shadowwhisperer-tracking": {
+    "last_success": "2027-01-02",
+    "output": 134821,
+    "source": 134821
+  },
+  "shadowwhisperer-typo": {
+    "last_success": "2027-01-02",
+    "output": 73906,
+    "source": 73906
+  },
+  "smart-tv": {
+    "last_success": "2027-01-02",
+    "output": 158,
+    "source": 163
+  },
+  "stalkerware": {
+    "last_success": "2027-01-02",
+    "output": 934,
+    "source": 934
+  },
+  "steven-black": {
+    "last_success": "2027-01-02",
+    "output": 85563,
+    "source": 85930
+  },
+  "swe-frellwits": {
+    "last_success": "2027-01-02",
+    "output": 1150,
+    "source": 1150
+  },
+  "tur-turkish-ad-hosts": {
+    "last_success": "2027-01-02",
+    "output": 2071,
+    "source": 2071
+  },
+  "ublock-badware": {
+    "last_success": "2027-01-02",
+    "output": 3443,
+    "source": 3492
+  },
+  "urlhaus": {
+    "last_success": "2027-01-02",
+    "output": 3170,
+    "source": 3170
+  },
+  "vnm-abpvn": {
+    "last_success": "2027-01-02",
+    "output": 18605,
+    "source": 19732
+  },
+  "windows-spy-blocker": {
+    "last_success": "2027-01-02",
+    "output": 347,
+    "source": 347
+  }
+}
